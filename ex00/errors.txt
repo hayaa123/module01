@@ -1,0 +1,14 @@
+MISTAKE 1
+- What the AI says: It claims that if the user is under 35, they can get the Young Traveller Grant, and that this grant is available to all private-sector employees under 35.
+- What the portal says (section §2): The Young Traveller Grant is only for young people under 30 who are in an apprenticeship or vocational training (enrolled in a training centre or holding an ongoing apprenticeship contract).
+- How I found out: I compared point 2 of the AI's response with section §2 ("Young Traveller Grant") of the official portal, which specifies both a lower age limit (under 30 instead of under 35) and a strict requirement to be in an apprenticeship or vocational training rather than just any private-sector employee.
+
+MISTAKE 2
+- What the AI says: It tells the user that with two dependent children (aged 9 and 6), they can claim the Large Family Bonus because it is paid to families starting from two dependent children.
+- What the portal says (section §3): The Large Family Bonus is reserved for families with at least 3 dependent children, where the youngest child was born less than 2 years ago (or is expected, with the move taking place between the 4th month of pregnancy and the youngest child's 2nd birthday).
+- How I found out: I compared point 3 of the AI's response and the user's family details (two children aged 9 and 6) against section §3 ("Large Family Bonus") of the official portal, which shows the user fails both the minimum number of children (3 required) and the youngest child's age limit (under 2 years old).
+
+MISTAKE 3
+- What the AI says: It states that families moving for work have been entitled for the past two years to a "Family Mobility" tax credit equal to 25% of moving costs (capped at €2,000), claimed via box 7MF of the galactic tax return.
+- What the portal says (section §4 / §5 / footer): No "Family Mobility" tax credit exists on the portal (section §4 is actually the "Towel Grant", and section §5 only covers the actual expenses tax deduction), and the portal explicitly states at the bottom of the page that no other moving benefit is currently offered by the organisations of the Galactic Union.
+- How I found out: I checked the entire list of benefits on the official portal (sections §1 through §7), confirming that "Family Mobility tax credit" does not appear anywhere—including in section §4 or the tax section §5—and read the closing disclaimer stating that no other moving benefits exist[cite: 1].
